@@ -1,0 +1,16 @@
+sku_id,category,on_hand_qty,safety_stock_qty,avg_lead_time_days,demand_last_30d,demand_last_60d,demand_last_90d,lead_time_last_month,region,supplier_id
+SKU-001,Tablets,1200,500,14,800,780,760,12,US-East,SUP-A
+SKU-002,Injectables,80,200,21,350,340,330,25,US-West,SUP-B
+SKU-003,Capsules,4500,300,7,200,210,195,7,EU,SUP-A
+SKU-004,Biologics,25,100,30,120,115,110,35,US-East,SUP-C
+SKU-005,Tablets,900,400,10,600,580,590,10,US-West,SUP-A
+SKU-006,Injectables,150,150,18,280,270,265,20,EU,SUP-B
+SKU-007,Capsules,3200,250,5,180,175,170,5,US-East,SUP-A
+SKU-008,Biologics,10,50,28,80,78,75,32,US-West,SUP-C
+SKU-009,Tablets,2100,600,12,950,940,930,11,EU,SUP-A
+SKU-010,Injectables,300,200,15,400,390,385,14,US-East,SUP-B
+SKU-011,Capsules,50,100,20,300,295,290,22,US-West,SUP-A
+SKU-012,Biologics,500,150,8,100,98,95,8,EU,SUP-C
+SKU-013,Tablets,700,350,16,650,640,630,18,US-East,SUP-A
+SKU-014,Injectables,1100,400,9,420,415,410,9,US-West,SUP-B
+SKU-015,Capsules,200,300,25,500,490,485,28,EU,SUP-A
